@@ -15,11 +15,11 @@ Goals:
 * Document owner: @twagoo
 * Developers: Claus, Andre
 
-## Team goals and business objectives
+### Team goals and business objectives
 
-## Background and strategic fit
+### Background and strategic fit
 
-## Assumptions
+### Assumptions
 
 * Tech
 * Business
