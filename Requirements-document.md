@@ -9,33 +9,34 @@ Goals:
 
 # Language Resource Switchboard Requirements
 
-* Target release: ??
-* Milestone: ...
+* Target release: v2.0 ??
+* Milestone: ... (TODO)
 * Document status: `DRAFT`
-* Document owner: @twagoo
-* Developers: Claus, Andre
+* Document owner: [@twagoo](https://github.com/twagoo)
+* Developers: [@claus-zinn](https://github.com/claus-zinn), [@andmor-](https://github.com/@andmor-)
 
 ### Team goals and business objectives
 
+TODO
+
 ### Background and strategic fit
+
+TODO
 
 ### Assumptions
 
-* Tech
-* Business
-* User
+(Tech, Business, User)
 
 ## Requirements
 
-* User Stories
-  * -> use cases; 
-  * prioritise
-
 (Table)
+
+TODO: extract from use cases
+TODO: prioritise
 
 ## User interaction and design
 
-* mockups/wireframes
+TODO: mockups/wireframes
 
 ## Questions
 
@@ -45,3 +46,5 @@ Goals:
 (Table)
 
 ## Not doing
+
+TODO: copy from use cases
