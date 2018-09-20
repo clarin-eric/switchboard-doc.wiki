@@ -2,20 +2,28 @@ Note: inspired by [this article](https://www.atlassian.com/agile/product-managem
 
 ```
 Goals:
-* shared understanding among teams and other stake holders 🤝
-* providing clear direction toward a product's purpose 👉
-* not get caught up with spec'ing out every detail to deliver the right software 👌
+* 🤝 shared understanding among teams and other stake holders
+* 👉 providing clear direction toward a product's purpose
+* 👌 not get caught up with spec'ing out every detail to deliver the right software
 ```
 
 # Language Resource Switchboard Requirements
 
-* Project specifics
-* Team goals and business objectives
-* Background and strategic fit
-* Assumptions
-  * Tech
-  * Business
-  * User
+* Target release: ??
+* Milestone: ...
+* Document status: `DRAFT`
+* Document owner: @twagoo
+* Developers: Claus, Andre
+
+## Team goals and business objectives
+
+## Background and strategic fit
+
+## Assumptions
+
+* Tech
+* Business
+* User
 
 ## Requirements
 
