@@ -23,11 +23,21 @@ The Switchboard should support resources that users find in the VLO, manage in t
 
 ### Background and strategic fit
 
-TODO
+TODO(?)
 
 ### Assumptions
 
-(Tech, Business, User)
+Tech:
+- All actions are performed online, unless specified otherwise
+- The resource(s) to be processed can be unequivocally identified e.g. through unique URL(s).
+
+Business:
+...
+
+User:
+
+- The user has access to the calling application (where the resource(s) was found, if applicable).
+- The user has access in the calling application (where the resource(s) was found, if applicable) to one or more resources to process with the help of the Switchboard.
 
 ## Requirements
 
@@ -42,6 +52,7 @@ TODO: mockups/wireframes
 
 ## Questions
 
+TODO
 * "things we need to decide or research"
 * open and closed+outcome
 
