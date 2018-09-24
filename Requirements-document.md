@@ -41,10 +41,12 @@ User:
 
 ## Requirements
 
-(Table)
-
 TODO: extract from use cases
 TODO: prioritise
+
+| # | User story title | User story description | Priority | Notes |
+| ------ | ------ | ------ | ------ | ------ |
+| 1 | Title | Description | HIGH | ... |
 
 ## User interaction and design
 
@@ -52,11 +54,11 @@ TODO: mockups/wireframes
 
 ## Questions
 
-TODO
-* "things we need to decide or research"
-* open and closed+outcome
+Things we need to decide or research:
 
-(Table)
+| Question | Outcome |
+| ------ | ------ |
+| First question... | First outcome... |
 
 ## Not doing
 
