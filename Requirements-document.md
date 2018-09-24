@@ -44,20 +44,20 @@ User:
 TODO: extract from use cases
 TODO: prioritise
 
-Note: these (or at least the initial set)
+Note: these (or at least the initial set) are adopted from the individual use cases described in the 'LRS Use cases' document.
 
 | # | User story title | User story description | Priority | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| 1 | Title | Identify a tool to process one or more resources, found via an external web application. Including the VLO, the VCR, or a cloud storage service | ?? | ... |
-| 4 | Title | Identify a tool to process one or more resources held locally on a researcher’s machine | ?? | ... |
-| 5 | Title | Identify a tool to process one or more resources held remotely on a generic online location | ?? | ... |
-| 10 | Title | Identify a tool to process a sample resource supplied via direct input | ?? | ... |
-| 2 | Title | List all available tasks and respective tools | ?? | ... |
-| 3 | Title | Add, remove or modify an application from the Switchboard tool registry | ?? | ... |
-| 6 | Title | Demonstrate the Switchboard functionality | ?? | ... |
-| 7 | Title | Enable users to provide feedback and report problems | ?? | ... |
-| 9 | Title | Test tool availability | ?? | ... |
-| 8 | Title | Collect usage information | ?? | ... |
+| 1 | Title | Identify a tool to process one or more resources, found via an external web application. Including the VLO, the VCR, or a cloud storage service | HIGH | Described in `LRS-UC1`  |
+| 2 | Title | Identify a tool to process one or more resources held locally on a researcher’s machine | HIGH | Described in `LRS-UC4` |
+| 3 | Title | Identify a tool to process one or more resources held remotely on a generic online location | HIGH | Described in `LRS-UC5` |
+| 4 | Title | Identify a tool to process a sample resource supplied via direct input | MEDIUM | Described in `LRS-UC10` |
+| 5 | Title | List all available tasks and respective tools | MEDIUM | Described in `LRS-UC2` |
+| 6 | Title | Add, remove or modify an application from the Switchboard tool registry | MEDIUM | Described in `LRS-UC3` |
+| 7 | Title | Demonstrate the Switchboard functionality | MEDIUM | Described in `LRS-UC6` |
+| 8 | Title | Enable users to provide feedback and report problems | MEDIUM | Described in `LRS-UC7` |
+| 9 | Title | Test tool availability | LOW | Described in `LRS-UC9` |
+| 10 | Title | Collect usage information | LOW | Described in `LRS-UC8` |
 
 
 ## User interaction and design
