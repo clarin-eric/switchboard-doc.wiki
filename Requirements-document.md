@@ -17,7 +17,9 @@ Goals:
 
 ### Team goals and business objectives
 
-TODO
+The CLARIN Language Resource Switchboard (LRS) aims at bridging the gap between resources and tools that can process these resources in one way or another.  The Switchboard can also be seen as an actionable Virtual Tool Registry. For a given resource, it should identify all tools that can process the resource based on the resource’s nature (format) and content (language). Users can then select and invoke the tool of their choosing. By invoking a tool, all relevant information about the resource in question is passed on to the tool, and the tool opens pre-initialised with the information gathered by the Switchboard. This makes it easy for users not only to identify the right tools to operate their resource, but also to initialize the chosen tool in a straightforward way.
+
+The Switchboard should support resources that users find in the VLO, manage in the VCR, store in their cloud space, or hold locally on their machine.
 
 ### Background and strategic fit
 
@@ -47,4 +49,4 @@ TODO: mockups/wireframes
 
 ## Not doing
 
-TODO: copy from use cases
+The Switchboard is not intended to be a tool to process, deposit or visualize resources in itself. It’s functionality should focus (as much as possible) on its sole purpose: to aid users finding the tools they need for operating the resource(s) they are interested on. Providing a tool discovery service extended by functionality to create a seamless bridge between resource discovery and processing tools.
