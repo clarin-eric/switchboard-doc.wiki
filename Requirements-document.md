@@ -44,6 +44,8 @@ User:
 TODO: extract from use cases
 TODO: prioritise
 
+Note: these (or at least the initial set)
+
 | # | User story title | User story description | Priority | Notes |
 | ------ | ------ | ------ | ------ | ------ |
 | 1 | Title | Identify a tool to process one or more resources, found via an external web application. Including the VLO, the VCR, or a cloud storage service | ?? | ... |
