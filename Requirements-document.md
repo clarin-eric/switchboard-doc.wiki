@@ -48,16 +48,16 @@ Note: these (or at least the initial set) are adopted from the individual use ca
 
 | # | User story title | User story description | Priority | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| 1 | Title | Identify a tool to process one or more resources, found via an external web application. Including the VLO, the VCR, or a cloud storage service | HIGH | Described in `LRS-UC1`  |
-| 2 | Title | Identify a tool to process one or more resources held locally on a researcher’s machine | HIGH | Described in `LRS-UC4` |
-| 3 | Title | Identify a tool to process one or more resources held remotely on a generic online location | HIGH | Described in `LRS-UC5` |
-| 4 | Title | Identify a tool to process a sample resource supplied via direct input | MEDIUM | Described in `LRS-UC10` |
-| 5 | Title | List all available tasks and respective tools | MEDIUM | Described in `LRS-UC2` |
-| 6 | Title | Add, remove or modify an application from the Switchboard tool registry | MEDIUM | Described in `LRS-UC3` |
-| 7 | Title | Demonstrate the Switchboard functionality | MEDIUM | Described in `LRS-UC6` |
-| 8 | Title | Enable users to provide feedback and report problems | MEDIUM | Described in `LRS-UC7` |
-| 9 | Title | Test tool availability | LOW | Described in `LRS-UC9` |
-| 10 | Title | Collect usage information | LOW | Described in `LRS-UC8` |
+| 1 | `LRS-UC1` | Identify a tool to process one or more resources, found via an external web application. Including the VLO, the VCR, or a cloud storage service | HIGH | |
+| 2 | `LRS-UC4` | Identify a tool to process one or more resources held locally on a researcher’s machine | HIGH |  |
+| 3 | `LRS-UC5` | Identify a tool to process one or more resources held remotely on a generic online location | HIGH |  |
+| 4 | `LRS-UC10` | Identify a tool to process a sample resource supplied via direct input | MEDIUM |  |
+| 5 | `LRS-UC2` | List all available tasks and respective tools | MEDIUM |  |
+| 6 | `LRS-UC3` | Add, remove or modify an application from the Switchboard tool registry | MEDIUM |  |
+| 7 | `LRS-UC6` | Demonstrate the Switchboard functionality | MEDIUM |  |
+| 8 | `LRS-UC7` | Enable users to provide feedback and report problems | MEDIUM |  |
+| 9 | `LRS-UC9` | Test tool availability | LOW |  |
+| 10 | `LRS-UC8` | Collect usage information | LOW |  |
 
 
 ## User interaction and design
