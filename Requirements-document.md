@@ -41,16 +41,13 @@ User:
 
 ## Requirements
 
-TODO: extract from use cases
-TODO: prioritise
-
 Note: these (or at least the initial set) are adopted from the individual use cases described in the 'LRS Use cases' document.
 
 | # | User story title | User story description | Priority | Notes |
 | ------ | ------ | ------ | ------ | ------ |
-| 1 | `LRS-UC1` | Identify a tool to process one or more resources, found via an external web application. Including the VLO, the VCR, or a cloud storage service | HIGH | |
-| 2 | `LRS-UC4` | Identify a tool to process one or more resources held locally on a researcher’s machine | HIGH |  |
-| 3 | `LRS-UC5` | Identify a tool to process one or more resources held remotely on a generic online location | HIGH |  |
+| 1 | Tool identification for resource(s) from external web app (`LRS-UC1`) | The researcher has access to one or more linguistic resources, via a CLARIN resource discovery application (primarily VLO or VCR) or via a cloud service and wants to process it in some way or another. | HIGH | |
+| 2 | Tool identification for resource(s) from local machine (`LRS-UC4`) | The researcher has local access to one or more linguistic resources (hence access was not obtained via any external web application) and wants to process it in some way or another. | HIGH |  |
+| 3 | Tool identification for resource(s) held remotely on a generic online location (`LRS-UC5`) | The researcher has online access to one or more linguistic resource(s) (hence access was not obtained via any integrated web application) and wants to process it with the help of the Switchboard. | HIGH |  |
 | 4 | `LRS-UC10` | Identify a tool to process a sample resource supplied via direct input | MEDIUM |  |
 | 5 | `LRS-UC2` | List all available tasks and respective tools | MEDIUM |  |
 | 6 | `LRS-UC3` | Add, remove or modify an application from the Switchboard tool registry | MEDIUM |  |
