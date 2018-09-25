@@ -25,6 +25,10 @@ The Switchboard should support resources that users find in the VLO, manage in t
 
 TODO(?)
 
+Part of EOSC-hub activities.
+
+Plays a key role in CLARIN-Europeana 'vision'
+
 ### Assumptions
 
 Tech:
