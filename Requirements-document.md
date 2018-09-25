@@ -45,7 +45,7 @@ User:
 
 ## Requirements
 
-Note: these (or at least the initial set) are adopted from the individual use cases described in the 'LRS Use cases' document.
+Note: these (or at least the initial set) are adopted from the individual use cases described in the [Language Resource Switchboard Use Cases document (CE-2018-1196)](https://office.clarin.eu/v/CE-2018-1196-language_resource_switchboard_use_cases.pdf). Where applicable, titles refer to individual use cases from this document by their use case number (`LRS-UC*`).
 
 | # | User story title | User story description | Priority | Notes |
 | ------ | ------ | ------ | ------ | ------ |
