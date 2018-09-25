@@ -48,13 +48,13 @@ Note: these (or at least the initial set) are adopted from the individual use ca
 | 1 | Tool identification for resource(s) from external web app (`LRS-UC1`) | The researcher has access to one or more linguistic resources, via a CLARIN resource discovery application (primarily VLO or VCR) or via a cloud service and wants to process it in some way or another. | HIGH | |
 | 2 | Tool identification for resource(s) from local machine (`LRS-UC4`) | The researcher has local access to one or more linguistic resources (hence access was not obtained via any external web application) and wants to process it in some way or another. | HIGH |  |
 | 3 | Tool identification for resource(s) held remotely on a generic online location (`LRS-UC5`) | The researcher has online access to one or more linguistic resource(s) (hence access was not obtained via any integrated web application) and wants to process it with the help of the Switchboard. | HIGH |  |
-| 4 | `LRS-UC10` | Identify a tool to process a sample resource supplied via direct input | MEDIUM |  |
-| 5 | `LRS-UC2` | List all available tasks and respective tools | MEDIUM |  |
-| 6 | `LRS-UC3` | Add, remove or modify an application from the Switchboard tool registry | MEDIUM |  |
-| 7 | `LRS-UC6` | Demonstrate the Switchboard functionality | MEDIUM |  |
-| 8 | `LRS-UC7` | Enable users to provide feedback and report problems | MEDIUM |  |
-| 9 | `LRS-UC9` | Test tool availability | LOW |  |
-| 10 | `LRS-UC8` | Collect usage information | LOW |  |
+| 4 | Tool identification for sample resource supplied via direct input (`LRS-UC10`) | The researcher (or a presenter demonstrating the Switchboard functionality) would like to quickly identify a processing tool by directly inputting some sample resource into the Switchboard, e.g. typing text into a text input box or speaking to a microphone after activating an audio capture option. | MEDIUM |  |
+| 5 | List all available tasks and respective tools (`LRS-UC2`) | The researcher wants to explore all possible processing tasks offered by the CLARIN tool space. Here, the Switchboard is used as a single point of access to explore all available tasks that can be executed over each possible resource type, as well as the tools that support those tasks. The Switchboard presents the researcher with a list of tasks further subdivided in lists of tools for each task. | MEDIUM |  |
+| 6 | Switchboard tool registry CRUD management (`LRS-UC3`) | The Switchboard operators want to add, remove or modify the metadata of a tool entry in the tool registry, so that the toolspace offered by the Switchboard to researchers is updated. | MEDIUM | Does not concern end-users |
+| 7 | Demonstrate Switchboard functionality (`LRS-UC6`) | A user (‘presenter’) wants to demonstrate the functionality of the Switchboard to interested parties. | MEDIUM | Does concern end-users |
+| 8 | Enable users to provide feedback and report problems (`LRS-UC7`) | The Switchboard operators and developers want to collect problem reports regarding the current production version to tackle operational issues and to generate user satisfaction metrics. | MEDIUM |  |
+| 9 | Test tool availability (`LRS-UC9`) | The Switchboard operators and developers want to collect basic status information and statistics about all the tools connected to the Switchboard, their availability, and their performance on standard parameters such as response times (ping) | LOW | Does concern end-users |
+| 10 | Collect usage information (`LRS-UC8`) | The Switchboard operators and developers want to collect anonymous usage information to tackle operational issues and to improve service quality.  They will want to, for instance, track how often a user changes the detected mediatype to infer meaningful information about the quality of the mediatype detection system. | LOW | Information collection works behind the scenes without active user involvement (and is hence complimentary to requirements `#1`, `#2`, `#3`, `#4` and `#5`). Does not concern end-users. |
 
 
 ## User interaction and design
