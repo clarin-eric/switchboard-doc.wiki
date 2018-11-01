@@ -63,7 +63,15 @@ Note: these (or at least the initial set) are adopted from the individual use ca
 
 ## User interaction and design
 
-TODO: mockups/wireframes
+## Main page
+LRS 'organic traffic' landing page providing options of providing input for the tools
+
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page.png]]
+
+## Tools selection
+After an input file has been provided (externally or via the main page) the list of tools is shown along with the characteristics of the input file including options to alter the language and media type.
+
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list.png]]
 
 ## Questions
 
