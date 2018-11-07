@@ -69,11 +69,31 @@ LRS 'organic traffic' landing page providing options of providing input for the 
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page.png]]
 ([source](https://docs.google.com/drawings/d/1eT_3RxE7ol_GW-CqUGiyKSNl23K_kqXQwLEOzQZ8Vig/edit?usp=sharing))
 
+### Open questions/undecided aspects
+* How much introductory text should be included (we agree on very little; some expandable help text could be included)
+* Put example content (text/URL) in input boxes or not? (undecided, might add to visual clutter)
+* How to present various input methods and allow to switch (tabs? horizontal alignment? grid?)
+* Which label to put on the 'submit' buttons (not 'Process')
+* Keep 'See all tools' button (probably not, as long as there is the tool inventory menu option)
+
+### TODOs
+* Incorporate responsive design
+* Describe dynamic response to input, e.g. submit controls becoming enabled/disabled depending on presence of content.
+
 ## Tools selection
 After an input file has been provided (externally or via the main page) the list of tools is shown along with the characteristics of the input file including options to alter the language and media type.
 
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list.png]]
 ([source](https://docs.google.com/drawings/d/1dXd0ob1tpAkmfNjol3pFea_NuiclzuAcbFAr38v8uPw/edit?usp=sharing))
+
+### Open questions/undecided aspects
+* Checkbox vs toggle for table options (group by task, include web services)
+* Scrollspy to quickly navigate to task categories?
+* Advanced options panel?
+
+### TODOs
+* Use 'file' instead of 'resource'
+* Order tasks alphabetically
 
 ## Questions
 
