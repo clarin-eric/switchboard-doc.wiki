@@ -101,7 +101,7 @@ Things we need to decide or research:
 
 | Question | Outcome |
 | ------ | ------ |
-| First question... | First outcome... |
+| What should the LRS's (deafult) behaviour be with respect to resource identified by a PID? Note: also depends on CLARIN's expectation/requirements regarding PID support by tools | To be discussed/decided |
 
 ## Not doing
 
