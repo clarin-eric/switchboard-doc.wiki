@@ -93,13 +93,10 @@ As shown above, initially the options for the tools list are not expanded. Next 
 In the state shown above, the 'input' section is collapsed. Within the tool section, the options panel is expanded. The tools table was scrolled down to the 'Text enhancement' section which can also be seen highlighted in the scrollspy. One of the tools was expanded so that its details and the 'Start the tool' button are shown.
 
 ### Open questions/undecided aspects
-* Checkbox vs toggle for table options (group by task, include web services)
 * Scrollspy to quickly navigate to task categories?
-* Advanced options panel?
+* Advanced options in a collapsed panel?
 
 ### TODOs
-* Use 'file' instead of 'resource'
-* Order tasks alphabetically
 
 ## Questions
 
