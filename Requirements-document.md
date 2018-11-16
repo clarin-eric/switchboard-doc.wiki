@@ -66,7 +66,7 @@ Note: these (or at least the initial set) are adopted from the individual use ca
 ## Main page
 LRS 'organic traffic' landing page providing options of providing input for the tools
 
-[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page.png]]
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page_v2.png]]
 ([source](https://docs.google.com/drawings/d/1eT_3RxE7ol_GW-CqUGiyKSNl23K_kqXQwLEOzQZ8Vig/edit?usp=sharing))
 
 ### Open questions/undecided aspects
@@ -83,7 +83,10 @@ LRS 'organic traffic' landing page providing options of providing input for the 
 ## Tools selection
 After an input file has been provided (externally or via the main page) the list of tools is shown along with the characteristics of the input file including options to alter the language and media type.
 
-[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list.png]]
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2%20initial.png]]
+([source](https://docs.google.com/drawings/d/1xj4Hct_oQDZuECnLK_Dx3KyxH8bPzIcsG2z9eLFSXBE/edit?usp=sharing))
+
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2.png]]
 ([source](https://docs.google.com/drawings/d/1dXd0ob1tpAkmfNjol3pFea_NuiclzuAcbFAr38v8uPw/edit?usp=sharing))
 
 ### Open questions/undecided aspects
