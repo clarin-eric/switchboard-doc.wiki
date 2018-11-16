@@ -69,25 +69,28 @@ LRS 'organic traffic' landing page providing options of providing input for the 
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page_v2.png]]
 ([source](https://docs.google.com/drawings/d/1eT_3RxE7ol_GW-CqUGiyKSNl23K_kqXQwLEOzQZ8Vig/edit?usp=sharing))
 
+Notes:
+* Introduction and tools sections are hidden/collapsed initially but can be expanded at any stage; tools will always show the filtered list of tools - i.e. the complete list if no file or content is provided
+* 'Find tools' button is disbaled until either a file is uploaded or a URL or text is entered into the box
+
 ### Open questions/undecided aspects
-* How much introductory text should be included (we agree on very little; some expandable help text could be included)
-* Put example content (text/URL) in input boxes or not? (undecided, might add to visual clutter)
-* How to present various input methods and allow to switch (tabs? horizontal alignment? grid?)
-* Which label to put on the 'submit' buttons (not 'Process')
-* Keep 'See all tools' button (probably not, as long as there is the tool inventory menu option)
+* ...
 
 ### TODOs
 * Incorporate responsive design
-* Describe dynamic response to input, e.g. submit controls becoming enabled/disabled depending on presence of content.
 
 ## Tools selection
-After an input file has been provided (externally or via the main page) the list of tools is shown along with the characteristics of the input file including options to alter the language and media type.
+After an input file has been provided (externally or via the main page) the list of tools is expanded if not already shown. The input section (drop area/text input) are replaced with the input characteristics form (language and media type).
 
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2%20initial.png]]
 ([source](https://docs.google.com/drawings/d/1xj4Hct_oQDZuECnLK_Dx3KyxH8bPzIcsG2z9eLFSXBE/edit?usp=sharing))
 
+As shown above, initially the options for the tools list are not expanded. Next to the table of tools, a 'scrollspy' component lists all available tasks giving a quick overview and means of navigating to the tools within a specific task category.
+
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2.png]]
 ([source](https://docs.google.com/drawings/d/1dXd0ob1tpAkmfNjol3pFea_NuiclzuAcbFAr38v8uPw/edit?usp=sharing))
+
+In the state shown above, the 'input' section is collapsed. Within the tool section, the options panel is expanded. The tools table was scrolled down to the 'Text enhancement' section which can also be seen highlighted in the scrollspy. One of the tools was expanded so that its details and the 'Start the tool' button are shown.
 
 ### Open questions/undecided aspects
 * Checkbox vs toggle for table options (group by task, include web services)
