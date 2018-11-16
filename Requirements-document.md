@@ -63,7 +63,7 @@ Note: these (or at least the initial set) are adopted from the individual use ca
 
 ## User interaction and design
 
-## Main page
+### Main page
 LRS 'organic traffic' landing page providing options of providing input for the tools
 
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page_v2.png]]
@@ -73,13 +73,10 @@ Notes:
 * Introduction and tools sections are hidden/collapsed initially but can be expanded at any stage; tools will always show the filtered list of tools - i.e. the complete list if no file or content is provided
 * 'Find tools' button is disbaled until either a file is uploaded or a URL or text is entered into the box
 
-### Open questions/undecided aspects
+#### Open questions/undecided aspects
 * ...
 
-### TODOs
-* Incorporate responsive design
-
-## Tools selection
+### Tools selection
 After an input file has been provided (externally or via the main page) the list of tools is expanded if not already shown. The input section (drop area/text input) are replaced with the input characteristics form (language and media type).
 
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2%20initial.png]]
@@ -92,11 +89,21 @@ As shown above, initially the options for the tools list are not expanded. Next 
 
 In the state shown above, the 'input' section is collapsed. Within the tool section, the options panel is expanded. The tools table was scrolled down to the 'Text enhancement' section which can also be seen highlighted in the scrollspy. One of the tools was expanded so that its details and the 'Start the tool' button are shown.
 
-### Open questions/undecided aspects
+#### Open questions/undecided aspects
 * Scrollspy to quickly navigate to task categories?
 * Advanced options in a collapsed panel?
 
-### TODOs
+#### TODOs
+
+### Responsive design/mobile layout
+
+Main page:
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page_v2_mobile.png]]
+([source](https://docs.google.com/drawings/d/1tqH_spVO6rVIsT51rp6hankFLm9o3Gi4aZEDbe0IGmE/edit?usp=sharing))
+
+Tool selection:
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2_mobile.png]]
+([source](https://docs.google.com/drawings/d/1dszcf8eiYVp61giye-2d4LnaOkjXaZ-Rbh3lF7MVhdY/edit?usp=sharing))
 
 ## Questions
 
