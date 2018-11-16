@@ -97,11 +97,13 @@ In the state shown above, the 'input' section is collapsed. Within the tool sect
 
 ### Responsive design/mobile layout
 
-Main page:
+#### Main page
+
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_1_main_page_v2_mobile.png]]
 ([source](https://docs.google.com/drawings/d/1tqH_spVO6rVIsT51rp6hankFLm9o3Gi4aZEDbe0IGmE/edit?usp=sharing))
 
-Tool selection:
+#### Tool selection
+
 [[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2_mobile.png]]
 ([source](https://docs.google.com/drawings/d/1dszcf8eiYVp61giye-2d4LnaOkjXaZ-Rbh3lF7MVhdY/edit?usp=sharing))
 
