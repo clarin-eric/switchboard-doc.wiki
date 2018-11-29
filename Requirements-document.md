@@ -72,6 +72,7 @@ LRS 'organic traffic' landing page providing options of providing input for the 
 Notes:
 * Introduction and tools sections are hidden/collapsed initially but can be expanded at any stage; tools will always show the filtered list of tools - i.e. the complete list if no file or content is provided
 * 'Find tools' button is disbaled until either a file is uploaded or a URL or text is entered into the box
+* 'Tool inventory' top menu item loads the page in a state with no resource input and the tools section expanded (no filtering, default options, group by task)
 
 #### Open questions/undecided aspects
 * ...
