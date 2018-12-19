@@ -80,13 +80,13 @@ Notes:
 ### Tools selection
 After an input file has been provided (externally or via the main page) the list of tools is expanded if not already shown. The input section (drop area/text input) are replaced with the input characteristics form (language and media type).
 
-[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2%20initial.png]]
-([source](https://docs.google.com/drawings/d/1xj4Hct_oQDZuECnLK_Dx3KyxH8bPzIcsG2z9eLFSXBE/edit?usp=sharing))
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v3_initial.png]]
+([source](https://docs.google.com/drawings/d/1tOXxK1Rsk-4ismXQpfSWWgK8IJ1ZHebTqkl0KELPLrU/edit?usp=sharing))
 
 As shown above, initially the options for the tools list are not expanded. Next to the table of tools, a 'scrollspy' component lists all available tasks giving a quick overview and means of navigating to the tools within a specific task category.
 
-[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2.png]]
-([source](https://docs.google.com/drawings/d/1dXd0ob1tpAkmfNjol3pFea_NuiclzuAcbFAr38v8uPw/edit?usp=sharing))
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v3.png]]
+([source](https://docs.google.com/drawings/d/1nsZ0ohRMmRya7VcIytHqpj4oZxpQLU1IxuP5b9socpU/edit?usp=sharing))
 
 In the state shown above, the 'input' section is collapsed. Within the tool section, the options panel is expanded. The tools table was scrolled down to the 'Text enhancement' section which can also be seen highlighted in the scrollspy. One of the tools was expanded so that its details and the 'Start the tool' button are shown.
 
@@ -105,8 +105,8 @@ In the state shown above, the 'input' section is collapsed. Within the tool sect
 
 #### Tool selection
 
-[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_v2_mobile.png]]
-([source](https://docs.google.com/drawings/d/1dszcf8eiYVp61giye-2d4LnaOkjXaZ-Rbh3lF7MVhdY/edit?usp=sharing))
+[[https://github.com/clarin-eric/LRSwitchboard-doc/raw/master/images/LRS_wireframe_2_tools_list_mobile_v3.png]]
+([source](https://docs.google.com/drawings/d/1OrceO0tuq4HHgeGPL4eyKZ6SV5OQ_132Ftwu3pIRG64/edit?usp=sharing))
 
 ## Questions
 
