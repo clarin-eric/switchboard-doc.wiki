@@ -7,6 +7,8 @@ Goals:
 * 👌 not get caught up with spec'ing out every detail to deliver the right software
 ```
 
+This is a **living document** and all of it parts should be considered work-in-progress. It does not necessarily represent the described application at any past, current or future stage of implementation.
+
 # Language Resource Switchboard Requirements
 
 * Target release: v2.0 ??
